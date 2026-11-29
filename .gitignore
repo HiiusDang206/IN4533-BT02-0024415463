@@ -1,0 +1,12 @@
+# Build files
+bin/
+obj/
+
+# VS
+.vs/
+*.user
+
+# Enviroment variables / secrets
+.env
+
+appsettings.Development.json
